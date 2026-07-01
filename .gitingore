@@ -1,0 +1,25 @@
+# Upload folders
+assets/uploads/
+qrcodes/
+backups/
+
+# Dependencies
+vendor/
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.vscode/settings.json
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
